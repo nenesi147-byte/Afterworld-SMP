@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Afterworld SMP</title>
+
+  <!-- Minecraft-style font -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0f140f;
+      --panel: #1a2418;
+      --green: #5aff7a;
+      --brown: #8b6b3e;
+      --white: #f2fff2;
+      --purple: #8b5cf6;
+      --muted: #a7c7a7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Press Start 2P', monospace;
+      background:
+        radial-gradient(circle at center, rgba(139,92,246,0.15), transparent 60%),
+        linear-gradient(180deg, #1a2418, var(--bg));
+      color: var(--white);
+      line-height: 1.8;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* subtle glow aura */
+    header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at center, rgba(90,255,122,0.15), transparent 65%);
+      z-index: 0;
+    }
+
+    header .content {
+      position: relative;
+      z-index: 1;
+      max-width: 720px;
+    }
+
+    header h1 {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      color: var(--green);
+      margin-bottom: 1rem;
+      text-shadow: 0 0 12px rgba(90,255,122,0.4);
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 0.7rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 1rem 1.6rem;
+      background: linear-gradient(180deg, var(--green), #3fbf5f);
+      color: #0b140e;
+      text-decoration: none;
+      border-radius: 6px;
+      box-shadow: 0 6px 0 #2e8f45;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 9px 0 #2e8f45;
+    }
+
+    section {
+      padding: 4rem 1.5rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .card {
+      background: linear-gradient(180deg, #1e2a1d, var(--panel));
+      border-left: 4px solid var(--brown);
+      border-radius: 10px;
+      padding: 2rem;
+      margin-bottom: 2.5rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 20px rgba(139,92,246,0.2);
+    }
+
+    h2 {
+      color: var(--green);
+      margin-bottom: 1.2rem;
+      font-size: 1rem;
+    }
+
+    p {
+      font-size: 0.65rem;
+      color: var(--white);
+    }
+
+    ul {
+      margin-top: 1rem;
+      padding-left: 1.2rem;
+      font-size: 0.65rem;
+    }
+
+    li {
+      margin-bottom: 0.9rem;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2.5rem 1rem;
+      font-size: 0.6rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header>
+    <div class="content">
+      <h1>AFTERWORLD SMP</h1>
+      <p>
+        A world where a group of Minecraft players were suddenly transported into.
+        Cut off from everything they knew, they must survive, adapt, and play their roles.
+        <br><br>
+        Will they survive? Stay tuned.
+      </p>
+      <a href="#join" class="btn">Join the SMP</a>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section>
+    <div class="card">
+      <h2>What is Afterworld SMP?</h2>
+      <p>
+        Afterworld SMP is a story-driven survival multiplayer server where the world itself
+        reacts to player choices. Lore is built naturally through events, conflicts,
+        alliances, and scripted moments.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Gameplay Style</h2>
+      <ul>
+        <li>Survival-focused with long-term progression</li>
+        <li>Role-based storytelling</li>
+        <li>Player-driven conflicts and alliances</li>
+        <li>Minimal admin interference</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Rules</h2>
+      <ul>
+        <li>Age requirement: 16+</li>
+        <li>Must be a Nigerian Minecraft player</li>
+        <li>Content creators must post at least once a week</li>
+        <li>You must work according to the role you are given</li>
+        <li>If a part is scripted, do not go off script</li>
+        <li>No cheats or unfair mods</li>
+        <li>Non–content creators will be side characters</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join">
+    <div class="card">
+      <h2>How to Join</h2>
+      <p>
+        Think you belong in the Afterworld?
+        Fill out the registration form below. Selected players will be contacted.
+      </p>
+      <br />
+      <a
+        href="https://forms.gle/PUT-YOUR-FORM-LINK-HERE"
+        class="btn"
+        target="_blank"
+      >
+        Registration Form
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Afterworld SMP • Not affiliated with Mojang
+  </footer>
+
+</body>
+</html>
